@@ -1,0 +1,21 @@
+# Ignore node dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+
+# Environment
+.env

@@ -1,0 +1,198 @@
+{
+  "members": [
+    {
+      "name": "John Doe Updated",
+      "age": 26,
+      "gender": "Male",
+      "email": "john_updated@example.com",
+      "phone": "9876543210",
+      "membership_type": "Gold Plus",
+      "join_date": "2025-01-10",
+      "trainer_id": 1,
+      "id": "1"
+    },
+    {
+      "id": "3988",
+      "name": "Alex Brown",
+      "age": 30,
+      "gender": "Male",
+      "email": "alex.brown@example.com",
+      "phone": "9876501234",
+      "membership_type": "Platinum",
+      "join_date": "2025-11-27",
+      "trainer_id": 1
+    },
+    {
+      "id": "70ad",
+      "name": "Alex Brown",
+      "age": 30,
+      "gender": "Male",
+      "email": "alex.brown@example.com",
+      "phone": "9876501234",
+      "membership_type": "Platinum",
+      "join_date": "2025-11-27",
+      "trainer_id": 1
+    },
+    {
+      "id": "124b",
+      "name": "Alex Brown",
+      "age": 30,
+      "gender": "Male",
+      "email": "alex.brown@example.com",
+      "phone": "9876501234",
+      "membership_type": "Platinum",
+      "join_date": "2025-11-27",
+      "trainer_id": 1
+    },
+    {
+      "id": "fa11",
+      "name": "suresh",
+      "age": "19",
+      "gender": "female",
+      "email": "suru123@mail.com",
+      "phone": "1234567893",
+      "membership_type": "platinum",
+      "join_date": "29-11-25",
+      "trainer_id": "7219"
+    }
+  ],
+  "trainers": [
+    {
+      "name": "Mike Johnson Updated",
+      "specialization": "Advanced Weight Training & Conditioning",
+      "experience_years": 8,
+      "email": "mike.johnson.updated@gymfit.com",
+      "phone": "9876543210",
+      "id": "1"
+    },
+    {
+      "id": "3",
+      "name": "Lisa Turner",
+      "specialization": "CrossFit & Nutrition",
+      "experience_years": 6,
+      "email": "lisa.turner@gymfit.com",
+      "phone": "9991112233"
+    },
+    {
+      "id": "4",
+      "name": "Lisa Turner",
+      "specialization": "CrossFit & Nutrition",
+      "experience_years": 6,
+      "email": "lisa.turner@gymfit.com",
+      "phone": "9991112233"
+    },
+    {
+      "id": "5",
+      "name": "Lisa Turner",
+      "specialization": "CrossFit & Nutrition",
+      "experience_years": 6,
+      "email": "lisa.turner@gymfit.com",
+      "phone": "9991112233"
+    },
+    {
+      "id": "6",
+      "name": "Lisa Turner",
+      "specialization": "CrossFit & Nutrition",
+      "experience_years": 6,
+      "email": "lisa.turner@gymfit.com",
+      "phone": "9991112233"
+    },
+    {
+      "id": "6840",
+      "name": "Lisa Turner",
+      "specialization": "CrossFit & Nutrition",
+      "experience_years": 6,
+      "email": "lisa.turner@gymfit.com",
+      "phone": "9991112233"
+    },
+    {
+      "id": "7",
+      "name": "Lisa Turner",
+      "specialization": "CrossFit & Nutrition",
+      "experience_years": 6,
+      "email": "lisa.turner@gymfit.com",
+      "phone": "9991112233"
+    },
+    {
+      "id": "8",
+      "name": "Chris Evans",
+      "specialization": "CrossFit & Functional Training",
+      "experience_years": 4,
+      "email": "chris.evans@gymfit.com",
+      "phone": "9998877665"
+    },
+    {
+      "id": "429f",
+      "name": "Chris Evans",
+      "specialization": "CrossFit & Functional Training",
+      "experience_years": 4,
+      "email": "chris.evans@gymfit.com",
+      "phone": "9998877665"
+    },
+    {
+      "id": "58b1",
+      "name": "Chris Evans",
+      "specialization": "CrossFit & Functional Training",
+      "experience_years": 4,
+      "email": "chris.evans@gymfit.com",
+      "phone": "9998877665"
+    }
+  ],
+  "workoutPlans": [
+    {
+      "plan_name": "Power & Endurance Plan",
+      "duration_weeks": 8,
+      "trainer_id": 1,
+      "description": "Focuses on strength building and stamina improvement.",
+      "id": "1"
+    },
+    {
+      "id": "ffe5",
+      "plan_name": "Full Body Strength Plan",
+      "duration_weeks": 10,
+      "trainer_id": 1,
+      "description": "A balanced plan targeting all muscle groups with progressive overload."
+    },
+    {
+      "id": "e191",
+      "plan_name": "Cardio & Core Blast",
+      "duration_weeks": 6,
+      "trainer_id": 2,
+      "description": "Includes HIIT, abs, and endurance sessions."
+    }
+  ],
+  "payments": [
+    {
+      "member_id": "2",
+      "amount": 1250,
+      "date": "2025-04-01",
+      "status": "Paid",
+      "method": "UPI",
+      "id": "2"
+    },
+    {
+      "id": "2f06",
+      "member_id": "1",
+      "amount": 2000,
+      "date": "2025-11-27",
+      "status": "Pending",
+      "method": "Cash"
+    },
+    {
+      "id": "5359",
+      "member_id": "3988",
+      "amount": "2000",
+      "date": "2025-11-28",
+      "method": "cash",
+      "status": "paid"
+    },
+    {
+      "id": "f150",
+      "member_id": "7212",
+      "amount": "1000",
+      "date": "2025-11-29",
+      "method": "cash",
+      "status": "pending"
+    }
+  ]
+}

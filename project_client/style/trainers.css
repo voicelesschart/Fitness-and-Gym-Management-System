@@ -1,0 +1,117 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #121212;
+  color: #eaeaea;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #1e1e1e;
+  color: #ffdd59;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+}
+
+.home-btn {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  text-decoration: none;
+  color: #fff;
+  background-color: #ffdd59;
+  padding: 8px 15px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.home-btn:hover {
+  background-color: #ffc700;
+  color: #000;
+}
+
+h2 {
+  text-align: center;
+  color: #ffdd59;
+}
+
+.form-section {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.form-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.form-container input {
+  padding: 10px;
+  width: 200px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background-color: #1e1e2f;
+  color: #fff;
+}
+
+.form-container input::placeholder {
+  color: #aaa;
+}
+
+#addTrainerBtn {
+  background-color: #ffdd59;
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#addTrainerBtn:hover {
+  background-color: #ffc700;
+}
+
+.table-section {
+  margin: 30px;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #444;
+  text-align: center;
+}
+
+th {
+  background-color: #1f1f33;
+  color: #ffdd59;
+}
+
+tr:nth-child(even) {
+  background-color: #181828;
+}
+
+button.action-btn {
+  background-color: #ffdd59;
+  border: none;
+  color: #000;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button.action-btn:hover {
+  background-color: #ffc700;
+}
